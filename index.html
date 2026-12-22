@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Khai CV ứng tuyển Tokutei 1</title>
+<meta property="og:title" content="Khai CV ứng tuyển Tokutei 1 (特定技能1号)">
+<meta property="og:description" content="Yamada Infra Technos, Tokai, Aichi. Điền bằng tiếng Việt trên điện thoại.">
+<style>
+:root{--son:#9a3b20;--son-nhat:#f7ece8;--muc:#1d2327;--phu:#59636b;--vien:#c9d0d5;--nen:#eef1f3;--loi:#b3161b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--nen);color:var(--muc);font:16px/1.55 -apple-system,"Segoe UI",Roboto,"Noto Sans",Arial,sans-serif}
+[hidden]{display:none!important}
+main,.dau>div{max-width:620px;margin:0 auto}
+.dau{background:var(--son);color:#fff;padding:18px 16px 14px}
+.dau p{margin:0;font-size:14px}
+h1{font-size:23px;line-height:1.25;margin:2px 0 0}
+.tien{display:flex;gap:4px;margin-top:14px}
+.tien i{flex:1;height:5px;border-radius:3px;background:rgba(255,255,255,.32)}
+.tien i.x{background:#fff}
+.dau .buoc{margin-top:7px}
+main{padding:16px 16px 40px}
+h2{font-size:20px;margin:4px 0 4px;line-height:1.3}
+.mo{color:var(--phu);margin:0 0 16px}
+.o{margin:0 0 20px}
+.nhan{display:block;font-weight:650;margin-bottom:2px}
+.nhan small{font-weight:400;color:var(--phu);font-size:13px;margin-left:4px}
+.nhan .bb{color:var(--loi)}
+.hd{color:var(--phu);font-size:14px;margin:0 0 6px}
+input[type=text],input[type=tel],input[type=email],textarea,select{width:100%;font:inherit;color:inherit;background:#fff;border:1px solid var(--vien);border-radius:8px;padding:11px 12px;min-height:48px}
+textarea{min-height:110px;resize:vertical}
+:focus-visible{outline:3px solid #2d7fb8;outline-offset:1px}
+.hang{display:grid;gap:8px}
+.ngay{grid-template-columns:1fr 1fr 1.25fr}.thang{grid-template-columns:1fr 1.25fr}
+.chon{display:flex;flex-wrap:wrap;gap:8px}
+.chon label{position:relative}
+.chon input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0}
+.chon span{display:block;background:#fff;border:1px solid var(--vien);border-radius:8px;padding:10px 14px;min-height:46px}
+.chon input:checked+span{background:var(--son-nhat);border-color:var(--son);box-shadow:inset 0 0 0 1px var(--son);font-weight:600}
+.chon input:focus-visible+span{outline:3px solid #2d7fb8;outline-offset:1px}
+.loi{color:var(--loi);font-size:14px;margin:5px 0 0;font-weight:600}
+.sai input,.sai select,.sai textarea,.sai .chon span{border-color:var(--loi)}
+.muc{background:#fff;border:1px solid var(--vien);border-radius:10px;padding:14px 14px 0;margin-bottom:12px}
+.muc-dau{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;font-weight:650}
+button{font:inherit;cursor:pointer;border-radius:8px;min-height:48px;padding:10px 18px}
+.chinh{background:var(--son);color:#fff;border:1px solid var(--son);font-weight:650;flex:1}
+.vien{background:#fff;color:var(--muc);border:1px solid var(--vien)}
+.chu{background:none;border:0;color:var(--son);padding:6px;min-height:44px;text-decoration:underline}
+button:disabled{opacity:.6;cursor:default}
+.nut{display:flex;gap:10px;margin-top:26px}
+.anh{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:8px}
+.anh figure{margin:0;text-align:center}
+.anh img{display:block;height:120px;max-width:180px;object-fit:cover;border-radius:6px;border:1px solid var(--vien)}
+.tai{display:inline-block;position:relative;background:#fff;border:1px dashed var(--son);color:var(--son);font-weight:600;border-radius:8px;padding:12px 16px}
+.tai input{position:absolute;inset:0;opacity:0;width:100%;height:100%;font-size:0}
+.tai:focus-within{outline:3px solid #2d7fb8}
+.khung{background:#fff;border:1px solid var(--vien);border-radius:10px;padding:14px 16px;margin-bottom:18px}
+.khung ul{margin:6px 0 0;padding-left:20px}.khung li{margin:4px 0}.khung p{margin:0 0 6px}
+dl{margin:0}dt{color:var(--phu);font-size:13px;margin-top:9px}dd{margin:0;white-space:pre-line;overflow-wrap:anywhere}
+.xem-dau{display:flex;justify-content:space-between;align-items:center}.xem-dau h3{margin:0;font-size:16px}
+.dongy{display:flex;gap:10px;align-items:flex-start}.dongy input{width:24px;height:24px;flex:none;margin:1px 0 0;accent-color:var(--son)}
+.bay{position:absolute;left:-9999px}
+</style>
+</head>
+<body>
+<header class="dau"><div>
+  <p>ヤマダインフラテクノス株式会社</p>
+  <h1>Khai CV ứng tuyển Tokutei 1</h1>
+  <div id="tienTrinh" hidden><div class="tien" id="tien" aria-hidden="true"></div><p class="buoc" id="buoc"></p></div>
+</div></header>
+<main id="man" tabindex="-1" style="outline:0"></main>
+<script>
+var API = 'https://script.google.com/macros/s/AKfycbzMqoAUMVmtUDTRKPfoFbuHD79ulu-ohYGqHShqpe-SdBItoYj39BgPzbXQOc7UzR49/exec';
+var KHOA = 'cv-tokutei1';
+
+/* ===== Nội dung form. dk = điều kiện hiện; bb = bắt buộc ===== */
+var oNhat = function (d) { return d.dangO === 'Nhật Bản'; };
+var oVN = function (d) { return d.dangO === 'Việt Nam'; };
+var coTTS = function (d) { return d.tts === 'Có'; };
+var BUOC = [
+ { ten: 'Thông tin cá nhân', mo: 'Phần này điền giống trên hộ chiếu.', o: [
+  { k:'ten', n:'Họ và tên', j:'氏名', bb:1, hd:'Cứ gõ bình thường, trang tự đổi sang IN HOA không dấu. Ví dụ: NGUYEN VAN AN', t:'ten', ac:'name' },
+  { k:'furigana', n:'Tên viết bằng Katakana', j:'フリガナ', hd:'Xem trên thẻ ngân hàng hoặc thẻ bảo hiểm. Không biết thì bỏ trống.' },
+  { k:'ngaySinh', n:'Ngày sinh', j:'生年月日', bb:1, t:'ngay', min:1950, max:2010 },
+  { k:'gioiTinh', n:'Giới tính', j:'性別', t:'chon', c:['Nam','Nữ'], hd:'Không muốn ghi thì bỏ qua.' },
+  { k:'chanDung', n:'Ảnh chân dung', j:'写真', t:'anh', max:1, hd:'Chụp từ ngực trở lên, nhìn thẳng, nền trắng, áo có cổ, không đội mũ. Chưa có ảnh thì gửi sau cũng được.' },
+  { k:'dangO', n:'Hiện bạn đang ở đâu?', j:'居住国', bb:1, t:'chon', c:['Nhật Bản','Việt Nam'] },
+  { k:'zip', n:'Mã bưu điện', j:'郵便番号', dk:oNhat, hd:'7 số, ví dụ: 476-0002', im:'numeric', re:/^\d{3}-?\d{4}$/, sai:'Mã bưu điện gồm 7 số, ví dụ 476-0002.' },
+  { k:'diaChi', n:'Địa chỉ đang ở', j:'現住所', bb:1, t:'dai', hd:function(d){return oVN(d)?'Ghi xã/phường và tỉnh/thành phố.':'Chép giống mặt trước thẻ cư trú, có cả tên nhà và số phòng.';} },
+  { k:'sdt', n:'Số điện thoại', j:'電話番号', bb:1, t:'tel', ac:'tel', hd:'Số đang dùng. Ví dụ: 080-1234-5678', re:/^[+\d][\d\s().-]{8,18}$/, sai:'Số điện thoại chưa đúng, bạn kiểm tra lại.' },
+  { k:'email', n:'Email', t:'email', ac:'email', re:/^\S+@\S+\.\S+$/, sai:'Email chưa đúng, ví dụ: ten@gmail.com' },
+  { k:'mxh', n:'Facebook hoặc Zalo', bb:1, hd:'Ghi tên Facebook hoặc số Zalo để công ty nhắn lịch phỏng vấn.' }
+ ]},
+ { ten: 'Visa', mo: function(d){return oVN(d)?'Bạn đã từng ở Nhật thì điền, chưa từng thì chọn "Chưa từng sang Nhật".':'Mở thẻ cư trú (在留カード) ra và chép theo.';}, o: [
+  { k:'visa', n:function(d){return oVN(d)?'Visa gần nhất khi ở Nhật':'Visa hiện tại';}, j:'在留資格', bb:1, t:'chon', c:function(d){return ['技能実習1号','技能実習2号','技能実習3号','特定技能1号','特定活動','留学','Khác'].concat(oVN(d)?['Chưa từng sang Nhật']:[]);}, hd:'Dòng 在留資格 trên thẻ. 技能実習 là thực tập sinh, 特定技能 là tokutei, 留学 là du học.' },
+  { k:'visaKhac', n:'Ghi tên visa', bb:1, dk:function(d){return d.visa==='Khác';} },
+  { k:'hanVisa', n:'Ngày hết hạn visa', j:'在留期間満了日', bb:1, t:'ngay', min:2024, max:2040, dk:oNhat, hd:'Ngày ở dòng 在留期間（満了日）trên thẻ cư trú.' },
+  { k:'nhapCanh', n:'Ngày đầu tiên sang Nhật', j:'初回入国日', bb:1, t:'ngay', min:1990, max:2027, dk:function(d){return d.visa!=='Chưa từng sang Nhật';}, hd:'Xem dấu nhập cảnh trong hộ chiếu.' },
+  { k:'veNuoc', n:'Ngày về nước', j:'帰国日', bb:1, t:'ngay', min:1990, max:2027, dk:function(d){return oVN(d)&&d.visa!=='Chưa từng sang Nhật';} },
+  { k:'tg1go', n:'Đã làm Tokutei 1 tổng cộng bao lâu?', j:'特定技能1号の通算期間', bb:1, dk:function(d){return d.visa&&d.visa!=='Chưa từng sang Nhật';}, hd:'Cộng hết các công ty. Ví dụ: 1 năm 6 tháng. Chưa làm thì ghi 0. Cần câu này vì Tokutei 1 có giới hạn tổng số năm.' },
+  { k:'tuChoi', n:'Đã từng bị Cục Xuất nhập cảnh Nhật từ chối hồ sơ visa chưa?', j:'不許可・不交付歴', bb:1, t:'chon', c:['Chưa','Có'], hd:'Tính cả xin sang Nhật (COE), gia hạn và đổi visa. Có thì vẫn ứng tuyển được, công ty cần biết để làm hồ sơ cho đúng.' },
+  { k:'tuChoiCt', n:'Bị từ chối khi nào, hồ sơ gì?', bb:1, t:'dai', dk:function(d){return d.tuChoi==='Có';}, hd:'Ví dụ: tháng 5/2024, xin gia hạn visa' }
+ ]},
+ { ten: 'Học vấn', mo: 'Ghi từ cấp 3 trở lên, trường học trước ghi trước. Không học cấp 3 thì ghi cấp 2.', o: [
+  { k:'hoc', t:'ds', ten:'Trường', bb:1, them:'Thêm trường', o:[
+   { k:'truong', n:'Tên trường', j:'学校名', bb:1, hd:'Ví dụ: THPT Mai Thúc Loan. Trường nghề, đại học thì ghi thêm ngành học.' },
+   { k:'tu', n:'Vào học', j:'入学', bb:1, t:'thang' },
+   { k:'den', n:'Ra trường', j:'卒業', bb:1, t:'thang' },
+   { k:'kq', n:'Kết quả', bb:1, t:'chon', c:['Tốt nghiệp','Nghỉ giữa chừng','Đang học'] }
+  ]}
+ ]},
+ { ten: 'Công việc', mo: 'Phần này công ty xem kỹ nhất, bạn cố nhớ đúng tháng năm.', o: [
+  { k:'tts', n:'Bạn đã hoặc đang đi thực tập sinh ở Nhật?', j:'技能実習', bb:1, t:'chon', c:['Có','Không'] },
+  { k:'ttsCty', n:'Tên công ty thực tập', j:'実習実施者', bb:1, dk:coTTS, hd:'Chép tiếng Nhật theo hợp đồng hoặc phiếu lương.' },
+  { k:'ttsNghe', n:'Nghề thực tập', j:'職種・作業', bb:1, dk:coTTS, hd:'Ví dụ: 塗装・鋼橋塗装作業. Không rõ tên tiếng Nhật thì ghi tiếng Việt: sơn cầu.' },
+  { k:'ttsNd', n:'Tên nghiệp đoàn', j:'監理団体', dk:coTTS, hd:'Ví dụ: 〇〇協同組合' },
+  { k:'ttsTu', n:'Bắt đầu thực tập', bb:1, t:'thang', dk:coTTS },
+  { k:'ttsDen', n:'Kết thúc thực tập', bb:1, t:'thang', dk:coTTS, hd:'Đang thực tập thì ghi tháng sẽ kết thúc.' },
+  { k:'ttsThi', n:'Kỳ thi tay nghề đã đỗ', j:'技能検定', bb:1, t:'chon', dk:coTTS, c:['基礎級','3級 / 随時3級','2級 / 随時2級','Chưa đỗ kỳ nào','Không nhớ'], hd:'Chọn cấp cao nhất. 基礎級 thi năm đầu, 3級 thi cuối năm thứ 3.' },
+  { k:'viec', t:'ds', ten:'Công việc', them:'Thêm công việc', tieu:'Các công việc khác', mo:'Ghi việc ở Việt Nam và việc Tokutei ở Nhật, việc trước ghi trước. Công ty thực tập ở trên không cần ghi lại. Có thời gian ở nhà hoặc làm nông thì cũng ghi vào.', o:[
+   { k:'cty', n:'Tên công ty', j:'会社名', bb:1, hd:'Làm tự do thì ghi: Tự do. Làm nhà thì ghi: Gia đình.' },
+   { k:'dien', n:'Làm ở đâu', bb:1, t:'chon', c:['Việt Nam','Nhật, Tokutei 1','Nhật, visa khác','Nước khác'] },
+   { k:'nd', n:'Công việc đã làm', j:'業務内容', bb:1, hd:'Ví dụ: hàn khung thép, sơn nhà, lắp giàn giáo' },
+   { k:'tu', n:'Vào làm', j:'入社', bb:1, t:'thang' },
+   { k:'den', n:'Nghỉ việc', j:'退社', t:'thang', hd:'Đang làm thì bỏ trống.' }
+  ]}
+ ]},
+ { ten: 'Tiếng Nhật và chứng chỉ', mo: 'Có giấy nào thì chụp giấy đó, không có thì bỏ qua.', o: [
+  { k:'nhat', n:'Bằng tiếng Nhật cao nhất', j:'日本語能力', bb:1, t:'chon', c:['N1','N2','N3','N4','N5','JFT-Basic A2','Chưa có'] },
+  { k:'nhatNgay', n:'Đỗ tháng nào', j:'合格年月', t:'thang', dk:function(d){return d.nhat&&d.nhat!=='Chưa có';} },
+  { k:'tgThi', n:'Bài thi Tokutei đã đỗ', j:'特定技能評価試験', hd:'Ghi tên ngành và tháng đỗ. Ví dụ: 建設（土木）, 07/2026. Chưa thi thì bỏ trống.' },
+  { k:'ccus', n:'Số thẻ CCUS', j:'技能者ID', im:'numeric', hd:'14 số, dành cho người đã làm xây dựng ở Nhật. Không có thì bỏ trống.', re:/^(\d[\s-]*){14}$/, sai:'Số CCUS gồm 14 số.' },
+  { k:'bangLai', n:'Bằng lái ô tô', j:'運転免許', bb:1, t:'chon', c:['Có bằng Nhật','Chỉ có bằng Việt Nam','Không có'] },
+  { k:'ccKhac', n:'Chứng chỉ khác', j:'資格', t:'dai', hd:'Ví dụ: 足場, フルハーネス, 玉掛け, 有機溶剤, xe nâng' },
+  { k:'giayTo', n:'Ảnh giấy tờ', j:'書類', t:'anh', max:5, hd:'Tối đa 5 ảnh: giấy đỗ 技能検定, giấy hoàn thành thực tập (修了証明書), bằng tiếng Nhật, giấy đỗ Tokutei. Đặt giấy trên bàn, chụp đủ 4 góc, chữ rõ. Chưa cần gửi thẻ cư trú và hộ chiếu.' }
+ ]},
+ { ten: 'Nguyện vọng', mo: 'Viết tiếng Việt, công ty sẽ dịch sang tiếng Nhật.', o: [
+  { k:'nganh', n:'Công việc muốn làm', j:'希望職種', bb:1, t:'chon', c:['Sơn cầu đường (塗装)','Giàn giáo (とび)','Việc nào cũng được'] },
+  { k:'batDau', n:'Khi nào có thể vào làm?', j:'入社可能時期', bb:1, hd:'Ví dụ: tháng 3/2027, hoặc sau khi hết hợp đồng ngày 10/04/2027' },
+  { k:'diXa', n:'Đi công trình tỉnh khác, ở lại nhiều ngày được không?', j:'出張', bb:1, t:'chon', c:['Được','Không được','Cần hỏi thêm'] },
+  { k:'pr', n:'Điểm mạnh của bạn', j:'自己PR', bb:1, t:'dai', hd:'2 đến 3 câu, nên có việc cụ thể. Ví dụ: Tôi làm sơn 3 năm, biết mài gỉ, sơn lót và sơn phủ bằng cọ, rulo. Tôi chưa nghỉ làm không phép lần nào.' },
+  { k:'lyDo', n:'Vì sao bạn muốn làm việc này?', j:'志望動機', bb:1, t:'dai', hd:'2 đến 3 câu. Ví dụ: Tôi muốn làm tiếp nghề sơn đã học khi thực tập và ở Nhật lâu dài.' },
+  { k:'cauHoi', n:'Câu hỏi hoặc yêu cầu', j:'本人希望', t:'dai', hd:'Muốn hỏi về lương, ký túc xá, ngày nghỉ thì ghi ở đây.' }
+ ]}
+];
+
+/* ===== Trạng thái ===== */
+var D = {}, ANH = { chanDung: [], giayTo: [] }, buoc = -1, dangXem = false, maBai = '', dangGui = false;
+function maMoi() { var a = new Uint8Array(12); crypto.getRandomValues(a); return Array.prototype.map.call(a, function (x) { return ('0' + x.toString(16)).slice(-2); }).join(''); }
+function luu() { try { localStorage.setItem(KHOA, JSON.stringify({ d: D, b: buoc, m: maBai })); } catch (e) {} }
+function xoaNhap() { try { localStorage.removeItem(KHOA); } catch (e) {} }
+var nhap = null;
+try { nhap = JSON.parse(localStorage.getItem(KHOA)); } catch (e) {}
+
+/* ===== Tiện ích ===== */
+var man = document.getElementById('man');
+function el(t, a, con) {
+  var x = document.createElement(t);
+  for (var k in a || {}) { if (k === 'text') x.textContent = a[k]; else if (k.slice(0, 2) === 'on') x.addEventListener(k.slice(2), a[k]); else if (a[k] != null && a[k] !== false) x.setAttribute(k, a[k] === true ? '' : a[k]); }
+  (con || []).forEach(function (c) { if (c) x.appendChild(c); });
+  return x;
+}
+function gt(v) { return typeof v === 'function' ? v(D) : v; }
+function hien(o) { return !o.dk || o.dk(D); }
+function khongDau(s) { return s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[đĐ]/g, 'D').toUpperCase().replace(/[^A-Z ]/g, ' ').replace(/\s+/g, ' ').trim(); }
+var dem = 0;
+
+/* ===== Vẽ từng ô ===== */
+function veO(o, noi, ds) {
+  var id = 'o' + (++dem), hd = gt(o.hd), v = noi[o.k], t = o.t || 'chu', nhom = t === 'chon' || t === 'ngay' || t === 'thang' || t === 'anh';
+  var loi = el('p', { class: 'loi', id: id + 'l', role: 'alert', hidden: true });
+  var nhan = el(nhom ? 'span' : 'label', { class: 'nhan', id: id + 'n', for: nhom ? null : id, text: gt(o.n) });
+  if (o.bb) nhan.appendChild(el('span', { class: 'bb', text: ' *' }));
+  if (o.j) nhan.appendChild(el('small', { lang: 'ja', text: o.j }));
+  var hop = el('div', nhom ? { class: 'o', role: 'group', 'aria-labelledby': id + 'n', 'aria-describedby': id + 'h ' + id + 'l' } : { class: 'o' }, [nhan, hd ? el('p', { class: 'hd', id: id + 'h', text: hd }) : null]);
+  function doi(x) { noi[o.k] = x; loi.hidden = true; hop.classList.remove('sai'); luu(); }
+  if (t === 'chon') {
+    hop.appendChild(el('div', { class: 'chon' }, gt(o.c).map(function (c) {
+      return el('label', {}, [el('input', { type: 'radio', name: id, value: c, checked: v === c, onchange: function () { doi(c); if (!ds) veLaiDieuKien(o.k); } }), el('span', { text: c })]);
+    })));
+  } else if (t === 'ngay' || t === 'thang') {
+    var p = String(v || '').split('/'); if (t === 'ngay') p = [p[2] || '', p[1] || '', p[0] || '']; else p = ['', p[1] || '', p[0] || ''];
+    var dat = function () {
+      if (!p[2] && !p[1] && !p[0]) return doi('');
+      doi(t === 'ngay' ? p[2] + '/' + p[1] + '/' + p[0] : p[2] + '/' + p[1]);
+    };
+    var sel = function (i, dau, n) {
+      return el('select', { 'aria-label': dau, onchange: function () { p[i] = this.value; dat(); } }, [el('option', { value: '', text: dau })].concat(Array.apply(null, Array(n)).map(function (_, x) { var s = ('0' + (x + 1)).slice(-2); return el('option', { value: s, text: dau + ' ' + (x + 1), selected: p[i] === s }); })));
+    };
+    hop.appendChild(el('div', { class: 'hang ' + t }, [t === 'ngay' ? sel(0, 'Ngày', 31) : null, sel(1, 'Tháng', 12),
+      el('input', { type: 'text', inputmode: 'numeric', maxlength: 4, placeholder: 'Năm', 'aria-label': 'Năm', value: p[2], oninput: function () { p[2] = this.value = this.value.replace(/\D/g, ''); dat(); } })]));
+  } else if (t === 'anh') {
+    var ds2 = el('div', { class: 'anh' }), nut = el('label', { class: 'tai' }), chu = el('span'), ip = el('input', { type: 'file', accept: 'image/*', multiple: o.max > 1, 'aria-labelledby': id + 'n' });
+    nut.appendChild(chu); nut.appendChild(ip);
+    var veAnh = function () {
+      ds2.textContent = '';
+      ANH[o.k].forEach(function (b, i) { ds2.appendChild(el('figure', {}, [el('img', { src: 'data:image/jpeg;base64,' + b, alt: 'Ảnh ' + (i + 1) }), el('button', { type: 'button', class: 'chu', text: 'Xóa ảnh', onclick: function () { ANH[o.k].splice(i, 1); veAnh(); } })])); });
+      nut.hidden = ANH[o.k].length >= o.max; chu.textContent = ANH[o.k].length ? 'Thêm ảnh' : 'Chọn hoặc chụp ảnh';
+    };
+    ip.addEventListener('change', async function () {
+      var f = Array.prototype.slice.call(ip.files), du = f.length > o.max - ANH[o.k].length; loi.hidden = true; chu.textContent = 'Đang xử lý ảnh…';
+      var hong = 0; f = f.slice(0, o.max - ANH[o.k].length);
+      for (var i = 0; i < f.length; i++) { try { ANH[o.k].push(await thuNho(f[i])); } catch (e) { hong++; } }
+      ip.value = ''; veAnh();
+      if (hong) { loi.textContent = 'Có ' + hong + ' ảnh không mở được. Bạn chụp màn hình ảnh đó rồi chọn lại.'; loi.hidden = false; }
+      else if (du) { loi.textContent = 'Chỉ nhận tối đa ' + o.max + ' ảnh.'; loi.hidden = false; }
+    });
+    veAnh(); hop.appendChild(ds2); hop.appendChild(nut);
+  } else {
+    var a = { id: id, 'aria-describedby': id + 'h ' + id + 'l', maxlength: t === 'dai' ? 1000 : 150, autocomplete: o.ac || 'off', inputmode: o.im };
+    if (t !== 'dai') a.type = t === 'tel' || t === 'email' ? t : 'text';
+    var x = el(t === 'dai' ? 'textarea' : 'input', a); x.value = v || '';
+    x.addEventListener('input', function () { doi(t === 'ten' ? khongDau(x.value) : x.value.trim()); });
+    if (t === 'ten') x.addEventListener('blur', function () { x.value = khongDau(x.value); });
+    hop.appendChild(x);
+  }
+  hop.appendChild(loi);
+  hop._bao = function (s) { loi.textContent = s; loi.hidden = false; hop.classList.add('sai'); };
+  hop._o = o; hop._noi = noi;
+  return hop;
+}
+
+function veDS(o) {
+  if (!D[o.k]) D[o.k] = o.bb ? [{}] : [];
+  var khung = el('section', { class: 'o' });
+  function ve(tieuDiem) {
+    khung.textContent = '';
+    if (o.tieu) khung.appendChild(el('h2', { text: o.tieu }));
+    if (o.mo) khung.appendChild(el('p', { class: 'mo', text: o.mo }));
+    D[o.k].forEach(function (d, i) {
+      var m = el('div', { class: 'muc' }, [el('div', { class: 'muc-dau' }, [el('span', { text: o.ten + ' ' + (i + 1) }),
+        D[o.k].length > (o.bb ? 1 : 0) ? el('button', { type: 'button', class: 'chu', text: 'Xóa', 'aria-label': 'Xóa ' + o.ten + ' ' + (i + 1), onclick: function () { D[o.k].splice(i, 1); luu(); ve(); } }) : null])]);
+      o.o.forEach(function (c) { m.appendChild(veO(c, d, true)); });
+      khung.appendChild(m);
+    });
+    if (D[o.k].length < 10) khung.appendChild(el('button', { type: 'button', class: 'vien', text: '+ ' + o.them, onclick: function () { D[o.k].push({}); luu(); ve(true); } }));
+    if (tieuDiem) { var ms = khung.querySelectorAll('.muc'), c = ms[ms.length - 1].querySelector('input'); if (c) c.focus(); }
+  }
+  ve(); return khung;
+}
+
+var hopO = [];
+function veLaiDieuKien(k) {
+  // Câu trả lời này làm hiện / ẩn hoặc đổi hướng dẫn của câu khác → vẽ lại, giữ chỗ đang đứng
+  var y = window.scrollY, gia = D[k]; veBuoc(true); window.scrollTo(0, y);
+  var x = Array.prototype.find.call(man.querySelectorAll('input[type=radio]:checked'), function (i) { return i.value === gia; });
+  if (x) x.focus({ preventScroll: true });
+}
+
+function veBuoc(giu) {
+  var b = BUOC[buoc]; man.textContent = ''; hopO = [];
+  tien(buoc, 'Bước ' + (buoc + 1) + ' / ' + BUOC.length);
+  man.appendChild(el('h2', { text: b.ten })); man.appendChild(el('p', { class: 'mo', text: gt(b.mo) + ' Dấu * là bắt buộc.' }));
+  b.o.forEach(function (o) { if (hien(o)) man.appendChild(o.t === 'ds' ? veDS(o) : veO(o, D)); });
+  man.appendChild(el('div', { class: 'nut' }, [
+    el('button', { type: 'button', class: 'vien', text: 'Quay lại', onclick: function () { if (buoc) di(buoc - 1); else { buoc = -1; veDau(); } } }),
+    el('button', { type: 'button', class: 'chinh', text: dangXem ? 'Xong, về phần xem lại' : 'Tiếp tục', onclick: function () { if (kiemTra()) di(dangXem ? BUOC.length : buoc + 1); } })]));
+  if (!giu) { window.scrollTo(0, 0); man.focus({ preventScroll: true }); }
+}
+function di(b) { buoc = b; luu(); if (b >= BUOC.length) veXem(); else veBuoc(); }
+function tien(i, chu) {
+  var t = document.getElementById('tien'); t.textContent = '';
+  for (var n = 0; n <= BUOC.length; n++) t.appendChild(el('i', { class: n <= i ? 'x' : '' }));
+  document.getElementById('buoc').textContent = chu; document.getElementById('tienTrinh').hidden = false;
+}
+
+/* ===== Kiểm tra ===== */
+function loiO(o, noi) {
+  var v = noi[o.k], t = o.t;
+  if (t === 'anh' || t === 'ds') return '';
+  if (!v) return o.bb ? (t === 'chon' ? 'Bạn chọn 1 ô nhé.' : t === 'ngay' || t === 'thang' ? 'Bạn chọn đủ ' + (t === 'ngay' ? 'ngày, ' : '') + 'tháng, năm.' : 'Bạn chưa điền mục này.') : '';
+  if (t === 'chon' && gt(o.c).indexOf(v) < 0) return 'Bạn chọn lại 1 ô nhé.';
+  if (t === 'ten' && !/^[A-Z]+( [A-Z]+)+$/.test(v)) return 'Ghi đủ cả họ và tên.';
+  if (t === 'ngay' || t === 'thang') {
+    var p = v.split('/'), nam = +p[0], th = +p[1], ng = t === 'ngay' ? +p[2] : 1;
+    if (!p[1] || (t === 'ngay' && !p[2]) || p[0].length !== 4) return 'Bạn chọn đủ ' + (t === 'ngay' ? 'ngày, ' : '') + 'tháng, và năm 4 số.';
+    var x = new Date(nam, th - 1, ng); if (x.getMonth() !== th - 1) return 'Tháng này không có ngày ' + ng + '.';
+    if (nam < (o.min || 1970) || nam > (o.max || 2035)) return 'Bạn xem lại năm ' + nam + '.';
+  }
+  if (o.re && !o.re.test(v)) return o.sai;
+  if (o.k === 'den' && noi.tu && noi.tu > v) return 'Tháng này đang trước tháng bắt đầu.';
+  if (o.k === 'ttsDen' && D.ttsTu && D.ttsTu > v) return 'Tháng này đang trước tháng bắt đầu.';
+  if (o.k === 'veNuoc' && D.nhapCanh && D.nhapCanh > v) return 'Ngày về nước đang trước ngày sang Nhật.';
+  return '';
+}
+function kiemTra() {
+  var dau = null;
+  man.querySelectorAll('.o').forEach(function (h) { if (!h._o) return; var l = loiO(h._o, h._noi); if (l) { h._bao(l); dau = dau || h; } });
+  if (dau) { dau.scrollIntoView({ block: 'center' }); var x = dau.querySelector('input,select,textarea'); if (x) x.focus({ preventScroll: true }); }
+  return !dau;
+}
+function buocThieu() {
+  for (var i = 0; i < BUOC.length; i++) for (var j = 0; j < BUOC[i].o.length; j++) {
+    var o = BUOC[i].o[j]; if (!hien(o)) continue;
+    if (o.t === 'ds') { var ds = D[o.k] || []; if (o.bb && !ds.length) return i; if (ds.some(function (d) { return o.o.some(function (c) { return loiO(c, d); }); })) return i; }
+    else if (loiO(o, D)) return i;
+  }
+  return -1;
+}
+
+/* ===== Ảnh: thu nhỏ còn cạnh dài 1600px ===== */
+function thuNho(f) {
+  return new Promise(function (ok, hong) {
+    var u = URL.createObjectURL(f), i = new Image();
+    i.onload = function () {
+      var t = Math.min(1, 1600 / Math.max(i.naturalWidth, i.naturalHeight)), c = document.createElement('canvas');
+      c.width = Math.round(i.naturalWidth * t); c.height = Math.round(i.naturalHeight * t);
+      var g = c.getContext('2d'); g.fillStyle = '#fff'; g.fillRect(0, 0, c.width, c.height); g.drawImage(i, 0, 0, c.width, c.height); URL.revokeObjectURL(u);
+      var s = c.toDataURL('image/jpeg', .82).split(',')[1]; s ? ok(s) : hong();
+    };
+    i.onerror = function () { URL.revokeObjectURL(u); hong(); }; i.src = u;
+  });
+}
+
+/* ===== Màn đầu, xem lại, gửi ===== */
+function veDau() {
+  document.getElementById('tienTrinh').hidden = true; man.textContent = '';
+  man.appendChild(el('p', { text: 'Bạn điền bằng tiếng Việt, công ty dựa vào đó làm CV tiếng Nhật (履歴書) và hẹn lịch phỏng vấn.' }));
+  man.appendChild(el('div', { class: 'khung' }, [el('p', { text: 'Chuẩn bị sẵn:' }), el('ul', {}, ['Hộ chiếu và thẻ cư trú để xem ngày tháng (không phải gửi ảnh)', 'Tên công ty, nghiệp đoàn và thời gian đã làm', 'Ảnh chân dung', 'Ảnh giấy đỗ tay nghề, bằng tiếng Nhật nếu có'].map(function (s) { return el('li', { text: s }); }))]));
+  man.appendChild(el('p', { class: 'mo', text: 'Đang điền mà thoát ra thì mở lại link trên cùng điện thoại, chữ đã điền vẫn còn. Riêng ảnh phải chọn lại.' }));
+  var co = nhap && nhap.d && nhap.d.ten;
+  man.appendChild(el('div', { class: 'nut' }, [
+    co ? el('button', { type: 'button', class: 'vien', text: 'Điền lại từ đầu', onclick: function () { if (!confirm('Xóa hết phần đã điền?')) return; xoaNhap(); nhap = null; D = {}; ANH = { chanDung: [], giayTo: [] }; maBai = maMoi(); dangXem = false; di(0); } }) : null,
+    el('button', { type: 'button', class: 'chinh', text: co ? 'Điền tiếp' : 'Bắt đầu', onclick: function () {
+      if (co && !D.ten) { D = nhap.d; maBai = nhap.m || maMoi(); di(Math.max(0, Math.min(nhap.b, BUOC.length))); }
+      else { maBai = maBai || maMoi(); di(0); }
+    } })]));
+}
+function sach() {   // chỉ gửi những mục đang hiện
+  var r = {}; BUOC.forEach(function (b) { b.o.forEach(function (o) { if (hien(o) && o.t !== 'anh' && D[o.k]) r[o.k] = D[o.k]; }); }); return r;
+}
+function veXem() {
+  var thieu = buocThieu(); if (thieu >= 0) { dangXem = true; buoc = thieu; veBuoc(); kiemTra(); return; }
+  dangXem = true; man.textContent = ''; tien(BUOC.length, 'Xem lại và gửi');
+  man.appendChild(el('h2', { text: 'Xem lại' })); man.appendChild(el('p', { class: 'mo', text: 'Kiểm tra tên, ngày tháng và số điện thoại. Sai chỗ nào bấm Sửa ở phần đó.' }));
+  BUOC.forEach(function (b, i) {
+    var dl = el('dl');
+    var dong = function (n, v) { dl.appendChild(el('dt', { text: n })); dl.appendChild(el('dd', { text: v })); };
+    b.o.forEach(function (o) {
+      if (!hien(o)) return;
+      if (o.t === 'ds') (D[o.k] || []).forEach(function (d, x) { dong(o.ten + ' ' + (x + 1), (d.truong || d.cty) + (d.nd ? ', ' + d.nd : '') + '\n' + d.tu + ' đến ' + (d.den || 'nay') + ' (' + (d.kq || d.dien) + ')'); });
+      else if (o.t === 'anh') dong(o.n, ANH[o.k].length ? ANH[o.k].length + ' ảnh' : 'Chưa có');
+      else if (D[o.k]) dong(gt(o.n), D[o.k]);
+    });
+    man.appendChild(el('section', { class: 'khung' }, [el('div', { class: 'xem-dau' }, [el('h3', { text: b.ten }), el('button', { type: 'button', class: 'chu', text: 'Sửa', 'aria-label': 'Sửa ' + b.ten, onclick: function () { di(i); } })]), dl]));
+  });
+  var tick = el('input', { type: 'checkbox', id: 'dongY' }), bay = el('input', { type: 'text', name: 'website', tabindex: -1, autocomplete: 'off', 'aria-hidden': 'true', class: 'bay' }), loi = el('p', { class: 'loi', role: 'alert', hidden: true });
+  man.appendChild(el('div', { class: 'khung' }, [
+    el('p', { text: 'Công ty nhận thông tin là ヤマダインフラテクノス株式会社 (Tokai, Aichi). Thông tin và ảnh chỉ dùng để xét tuyển, làm CV tiếng Nhật và liên lạc phỏng vấn cho đơn Tokutei 1.' }),
+    el('label', { class: 'dongy' }, [tick, el('span', { text: 'Tôi đồng ý, và những gì tôi khai là đúng sự thật.' })])]));
+  man.appendChild(bay); man.appendChild(loi);
+  var gui = el('button', { type: 'button', class: 'chinh', text: 'Gửi CV' });
+  man.appendChild(el('div', { class: 'nut' }, [gui]));
+  function bao(s) { loi.textContent = s; loi.hidden = false; loi.scrollIntoView({ block: 'center' }); }
+  gui.addEventListener('click', async function () {
+    if (dangGui) return; loi.hidden = true;
+    if (!tick.checked) return bao('Bạn đánh dấu vào ô đồng ý rồi mới gửi được.');
+    dangGui = true; gui.disabled = true; gui.textContent = 'Đang gửi, đừng tắt trang…';
+    var d = sach(); d.dongY = true;
+    var anh = []; ['chanDung', 'giayTo'].forEach(function (k) { ANH[k].forEach(function (b) { anh.push({ loai: k, b64: b }); }); });
+    var kq;
+    try { var r = await fetch(API, { method: 'POST', body: JSON.stringify({ id: maBai, d: d, anh: anh, web: bay.value }) }); kq = await r.json(); }
+    catch (e) { kq = { ok: false, loi: 'Chưa gửi được. Bạn kiểm tra mạng rồi bấm gửi lại, phần đã điền vẫn còn.' }; }
+    dangGui = false;
+    if (kq.ok) return veXong();
+    gui.disabled = false; gui.textContent = 'Gửi lại'; bao(kq.loi || 'Chưa gửi được, bạn bấm gửi lại.');
+  });
+  window.scrollTo(0, 0); man.focus({ preventScroll: true });
+}
+function veXong() {
+  xoaNhap(); var ten = D.ten; D = {}; nhap = null; ANH = { chanDung: [], giayTo: [] }; buoc = -1;
+  document.getElementById('tienTrinh').hidden = true; man.textContent = '';
+  man.appendChild(el('h2', { text: 'Đã nhận CV của ' + ten }));
+  man.appendChild(el('p', { text: 'Công ty xem xong sẽ nhắn cho bạn qua Facebook, Zalo hoặc điện thoại. Bạn có thể đóng trang này.' }));
+  man.appendChild(el('p', { class: 'mo', text: 'Muốn sửa hoặc gửi thêm giấy tờ thì nhắn lại cho người đã gửi link này.' }));
+  window.scrollTo(0, 0); man.focus({ preventScroll: true });
+}
+veDau();
+</script>
+</body>
+</html>
